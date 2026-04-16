@@ -8,11 +8,12 @@ third_party {
     type: HOMEPAGE
     value: "https://pypi.org/project/google-auth/"
   }
-  url {
-    type: GIT
-    value: "https://github.com/googleapis/google-auth-library-python"
+  identifier {
+    type: "Git"
+    value: "https://github.com/googleapis/google-auth-library-python.git"
+    version: "e6278a815895e050e57fc516f086b4bc89a0864a"
+    closest_version: "v2.3.3"
   }
-  version: "v2.3.3"
   last_upgrade_date { year: 2022 month: 1 day: 4 }
   license_type: NOTICE
 }
